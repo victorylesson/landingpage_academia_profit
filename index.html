@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProFit Academia - Transforme Seu Corpo, Transforme Sua Vida</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+          <span class="logo-text"
+            >Pro<span class="logo-highlight">Fit</span></span
+          >
+        </div>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#espaco" class="nav-link">Nosso Espaço</a></li>
+          <li><a href="#planos" class="nav-link">Planos</a></li>
+          <li><a href="#aulas" class="nav-link">Aulas</a></li>
+          <li><a href="#dicas" class="nav-link">Dicas</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#localizacao" class="nav-link">Localização</a></li>
+          <li><a href="#cadastro" class="nav-btn-primary">Cadastre-se</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-fire"></i>
+          <span>Mais de 5.000 alunos transformados</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-line1">TRANSFORME SEU</span>
+          <span class="hero-line2">CORPO</span>
+          <span class="hero-line3"
+            >TRANSFORME SUA <span class="highlight">VIDA</span></span
+          >
+        </h1>
+        <p class="hero-subtitle">
+          Na ProFit, você não apenas treina. Você evolui. Equipamentos de última
+          geração, profissionais certificados e um ambiente que te impulsiona a
+          superar seus limites.
+        </p>
+        <div class="hero-cta">
+          <a href="#cadastro" class="btn-primary pulse-btn">
+            <span>Começar Agora</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#espaco" class="btn-secondary">
+            <i class="fas fa-play-circle"></i>
+            <span>Conhecer a Academia</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-target="50">0</span>
+            <span class="stat-label">Professores Especialistas</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="200">0</span>
+            <span class="stat-label">Equipamentos Premium</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="120">0</span>
+            <span class="stat-label">Aulas Semanais</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-indicator">
+          <span>Role para explorar</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="espaco" id="espaco">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">AMBIENTE PREMIUM</span>
+          <h2 class="section-title">
+            Conheça Nosso <span class="highlight">Espaço</span>
+          </h2>
+          <p class="section-subtitle">
+            Uma estrutura completa pensada para o seu máximo desempenho, com
+            áreas especializadas para cada tipo de treino.
+          </p>
+        </div>
+        <div class="tabs-container">
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="musculacao">
+              <i class="fas fa-dumbbell"></i>
+              <span>Musculação</span>
+            </button>
+            <button class="tab-btn" data-tab="cardio">
+              <i class="fas fa-heartbeat"></i>
+              <span>Cardio</span>
+            </button>
+            <button class="tab-btn" data-tab="coletivas">
+              <i class="fas fa-users"></i>
+              <span>Aulas Coletivas</span>
+            </button>
+            <button class="tab-btn" data-tab="crossfit">
+              <i class="fas fa-running"></i>
+              <span>CrossFit</span>
+            </button>
+            <button class="tab-btn" data-tab="recepcao">
+              <i class="fas fa-concierge-bell"></i>
+              <span>Recepção</span>
+            </button>
+            <button class="tab-btn" data-tab="livre">
+              <i class="fas fa-spa"></i>
+              <span>Espaço Livre</span>
+            </button>
+          </div>
+          <div class="tabs-content">
+            <div class="tab-panel active" id="musculacao">
+              <div class="tab-image">
+                <img
+                  src="images/espaco-musculacao.jpg"
+                  alt="Área de Musculação"
+                />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Área Mais Popular</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>Musculação de Alta Performance</h3>
+                <p>
+                  Nossa área de musculação conta com mais de 200 equipamentos da
+                  marca Life Fitness e Hammer Strength, incluindo máquinas com
+                  cargas ajustáveis, bancos livres, halteres de até 60kg e áreas
+                  de treino funcional integrado.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Aparelhos importados de
+                    última geração
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Área de peso livre com
+                    plataformas de elevação
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Circuito de máquinas
+                    para iniciantes
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Monitoramento digital de
+                    cargas e séries
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero Treinar Aqui</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="tab-panel" id="cardio">
+              <div class="tab-image">
+                <img src="images/espaco-cardio.jpg" alt="Área de Cardio" />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-fire-alt"></i>
+                    <span>Queima Máxima</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>Cardio com Vista Panorâmica</h3>
+                <p>
+                  Uma área inspiradora com esteiras, elípticos, bicicletas e
+                  remos posicionados em frente a grandes janelas panorâmicas.
+                  Treine com entretenimento integrado em telas individuais ou
+                  aproveite a vista.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Esteiras com inclinação
+                    automática
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Bicicletas spin com
+                    ajuste ergométrico
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Simuladores de escada e
+                    remo
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Monitores de frequência
+                    cardíaca integrados
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero Treinar Aqui</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="tab-panel" id="coletivas">
+              <div class="tab-image">
+                <img src="images/espaco-coletivas.jpg" alt="Aulas Coletivas" />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-music"></i>
+                    <span>Energia Coletiva</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>Aulas Coletivas que Empolgam</h3>
+                <p>
+                  Salas de aula com sistema de som premium, iluminação cênica e
+                  palco para instrutores. Do Zumba ao Body Combat, do Yoga ao
+                  Pilates, temos aulas para todos os gostos e níveis.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Até 30 aulas por dia
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Instrutores certificados
+                    internacionalmente
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Salas com piso especial
+                    e espelhos
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Reserva de vaga pelo app
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero Participar</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="tab-panel" id="crossfit">
+              <div class="tab-image">
+                <img src="images/espaco-crossfit.jpg" alt="Área de CrossFit" />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>Força Total</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>CrossFit & Treino Funcional</h3>
+                <p>
+                  Box de CrossFit completo com equipamentos Rogue, incluindo
+                  rings, cordas, caixas plyo, kettlebells, medicine balls e área
+                  de escalada. Treinos em grupo com coach especializado.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Equipamentos Rogue
+                    oficiais
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Coaches CF-L1 e CF-L2
+                    certificados
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> WODs diários programados
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Área de aquecimento e
+                    mobilidade
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero o Desafio</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="tab-panel" id="recepcao">
+              <div class="tab-image">
+                <img src="images/espaco-recepcao.jpg" alt="Recepção" />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-smile"></i>
+                    <span>Atendimento VIP</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>Recepção que Recepciona de Verdade</h3>
+                <p>
+                  Ambiente acolhedor com lounge de espera, café gourmet
+                  disponível, loja de suplementos e acessórios fitness, e uma
+                  equipe treinada para tornar sua experiência excepcional desde
+                  a entrada.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Café e chá gratuitos
+                    para alunos
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Loja de suplementos com
+                    desconto
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Armários digitais com
+                    biometria
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Área de coworking
+                    pós-treino
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero Conhecer</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="tab-panel" id="livre">
+              <div class="tab-image">
+                <img src="images/espaco-livre.jpg" alt="Espaço Livre" />
+                <div class="tab-image-overlay">
+                  <div class="tab-badge">
+                    <i class="fas fa-leaf"></i>
+                    <span>Bem-Estar</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-info">
+                <h3>Espaço Livre & Bem-Estar</h3>
+                <p>
+                  Área de descanso e recuperação com esteiras de foam rolling,
+                  zona de alongamento guiado, sauna seca e vapor, além de um
+                  jardim interno para meditação e respiração.
+                </p>
+                <ul class="tab-features">
+                  <li>
+                    <i class="fas fa-check-circle"></i> Sauna seca e vapor
+                    inclusos
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Sala de meditação e yoga
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Duchas com água aquecida
+                  </li>
+                  <li>
+                    <i class="fas fa-check-circle"></i> Toalhas e amenities
+                    inclusos
+                  </li>
+                </ul>
+                <a href="#cadastro" class="tab-cta">
+                  <span>Quero Relaxar</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="planos" id="planos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">INVESTIMENTO</span>
+          <h2 class="section-title">
+            Escolha Seu <span class="highlight">Plano</span>
+          </h2>
+          <p class="section-subtitle">
+            Invista no seu melhor. Planos flexíveis que se adaptam aos seus
+            objetivos e ao seu bolso. Todos incluem acesso completo à estrutura.
+          </p>
+        </div>
+        <div class="planos-grid">
+          <div class="plano-card">
+            <div class="plano-header">
+              <span class="plano-tag">Flexível</span>
+              <h3 class="plano-nome">Mensal</h3>
+              <p class="plano-desc">
+                Ideal para quem quer começar sem compromisso
+              </p>
+            </div>
+            <div class="plano-preco">
+              <span class="moeda">R$</span>
+              <span class="valor">149</span>
+              <span class="periodo">/mês</span>
+            </div>
+            <ul class="plano-features">
+              <li><i class="fas fa-check"></i> Acesso ilimitado à academia</li>
+              <li><i class="fas fa-check"></i> Todas as áreas inclusas</li>
+              <li><i class="fas fa-check"></i> Aulas coletivas básicas</li>
+              <li><i class="fas fa-check"></i> App ProFit com treinos</li>
+              <li><i class="fas fa-check"></i> Avaliação física mensal</li>
+              <li class="nao-inclui">
+                <i class="fas fa-times"></i> Aulas especiais (Yoga, Pilates)
+              </li>
+              <li class="nao-inclui">
+                <i class="fas fa-times"></i> Acesso a outras unidades
+              </li>
+            </ul>
+            <a href="#cadastro" class="plano-btn">
+              <span>Quero Este Plano</span>
+            </a>
+          </div>
+          <div class="plano-card destaque">
+            <div class="plano-destaque-badge">
+              <span>MAIS POPULAR</span>
+            </div>
+            <div class="plano-header">
+              <span class="plano-tag">Recomendado</span>
+              <h3 class="plano-nome">Trimestral</h3>
+              <p class="plano-desc">
+                O equilíbrio perfeito entre valor e compromisso
+              </p>
+            </div>
+            <div class="plano-preco">
+              <span class="moeda">R$</span>
+              <span class="valor">129</span>
+              <span class="periodo">/mês</span>
+            </div>
+            <div class="plano-economia">
+              <span>Economize R$ 60 a cada 3 meses!</span>
+            </div>
+            <ul class="plano-features">
+              <li><i class="fas fa-check"></i> Acesso ilimitado à academia</li>
+              <li><i class="fas fa-check"></i> Todas as áreas inclusas</li>
+              <li><i class="fas fa-check"></i> Aulas coletivas ilimitadas</li>
+              <li><i class="fas fa-check"></i> App ProFit com treinos</li>
+              <li><i class="fas fa-check"></i> Avaliação física quinzenal</li>
+              <li><i class="fas fa-check"></i> 1 aula especial por semana</li>
+              <li class="nao-inclui">
+                <i class="fas fa-times"></i> Acesso a outras unidades
+              </li>
+            </ul>
+            <a href="#cadastro" class="plano-btn btn-destaque">
+              <span>Quero Este Plano</span>
+            </a>
+          </div>
+          <div class="plano-card">
+            <div class="plano-header">
+              <span class="plano-tag">Completo</span>
+              <h3 class="plano-nome">Anual</h3>
+              <p class="plano-desc">Para quem leva a sério a transformação</p>
+            </div>
+            <div class="plano-preco">
+              <span class="moeda">R$</span>
+              <span class="valor">99</span>
+              <span class="periodo">/mês</span>
+            </div>
+            <div class="plano-economia">
+              <span>Economize R$ 600 por ano!</span>
+            </div>
+            <ul class="plano-features">
+              <li><i class="fas fa-check"></i> Acesso ilimitado à academia</li>
+              <li><i class="fas fa-check"></i> Todas as áreas inclusas</li>
+              <li><i class="fas fa-check"></i> Aulas coletivas ilimitadas</li>
+              <li><i class="fas fa-check"></i> App ProFit PRO com treinos</li>
+              <li><i class="fas fa-check"></i> Avaliação física semanal</li>
+              <li><i class="fas fa-check"></i> Aulas especiais ilimitadas</li>
+              <li><i class="fas fa-check"></i> Acesso em todas as unidades</li>
+            </ul>
+            <a href="#cadastro" class="plano-btn">
+              <span>Quero Este Plano</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cadastro" id="cadastro">
+      <div class="container">
+        <div class="cadastro-wrapper">
+          <div class="cadastro-content">
+            <span class="section-tag">COMECE AGORA</span>
+            <h2 class="section-title">
+              Faça Parte da <span class="highlight">ProFit</span>
+            </h2>
+            <p class="section-subtitle">
+              Preencha seus dados e escolha seu plano. Um consultor entrará em
+              contato para agendar sua visita e ativar sua matrícula.
+            </p>
+            <div class="cadastro-beneficios">
+              <div class="beneficio-item">
+                <i class="fas fa-gift"></i>
+                <div>
+                  <h4>Kit Boas-Vindas</h4>
+                  <p>Brinde exclusivo na ativação</p>
+                </div>
+              </div>
+              <div class="beneficio-item">
+                <i class="fas fa-calendar-check"></i>
+                <div>
+                  <h4>7 Dias Grátis</h4>
+                  <p>Experimente antes de decidir</p>
+                </div>
+              </div>
+              <div class="beneficio-item">
+                <i class="fas fa-user-check"></i>
+                <div>
+                  <h4>Consultor Exclusivo</h4>
+                  <p>Acompanhamento personalizado</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cadastro-form-wrapper">
+            <form class="cadastro-form" id="cadastroForm">
+              <h3 class="form-title">Quero Conhecer a Academia</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nome">Nome Completo</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Seu nome"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">E-mail</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="seu@email.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefone">WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(00) 00000-0000"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="idade">Idade</label>
+                  <input
+                    type="number"
+                    id="idade"
+                    name="idade"
+                    placeholder="25"
+                    min="14"
+                    max="90"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="plano">Plano de Interesse</label>
+                <select id="plano" name="plano" required>
+                  <option value="">Selecione um plano</option>
+                  <option value="mensal">Plano Mensal - R$ 149/mês</option>
+                  <option value="trimestral">
+                    Plano Trimestral - R$ 129/mês
+                  </option>
+                  <option value="anual">Plano Anual - R$ 99/mês</option>
+                  <option value="visita">Quero Conhecer Antes</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="objetivo">Seu Objetivo Principal</label>
+                <select id="objetivo" name="objetivo">
+                  <option value="">Selecione (opcional)</option>
+                  <option value="emagrecer">Emagrecimento</option>
+                  <option value="ganhar-massa">Ganho de Massa Muscular</option>
+                  <option value="condicionamento">
+                    Condicionamento Físico
+                  </option>
+                  <option value="saude">Saúde e Bem-Estar</option>
+                  <option value="atleta">Preparação para Competição</option>
+                </select>
+              </div>
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" required />
+                  <span class="checkmark"></span>
+                  Concordo em receber contato sobre planos e promoções
+                </label>
+              </div>
+              <button type="submit" class="form-submit">
+                <span>Quero Começar Agora</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+              <p class="form-disclaimer">
+                <i class="fas fa-shield-alt"></i>
+                Seus dados estão protegidos. Não enviamos spam.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aulas" id="aulas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PROGRAMAÇÃO</span>
+          <h2 class="section-title">
+            Aulas que <span class="highlight">Transformam</span>
+          </h2>
+          <p class="section-subtitle">
+            De segunda a sábado, nossa grade oferece diversidade para nunca
+            deixar sua rotina monótona. Encontre a aula que combina com você.
+          </p>
+        </div>
+        <div class="aulas-grid">
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-fire"></i>
+            </div>
+            <h3>HIIT Explosivo</h3>
+            <p>
+              Treinos intervalados de alta intensidade para queima máxima de
+              gordura em menos tempo.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 45 min</span>
+              <span><i class="fas fa-signal"></i> Intenso</span>
+            </div>
+          </div>
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-spa"></i>
+            </div>
+            <h3>Yoga Flow</h3>
+            <p>
+              Conexão mente-corpo com posturas fluidas, respiração e relaxamento
+              profundo.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 60 min</span>
+              <span><i class="fas fa-signal"></i> Moderado</span>
+            </div>
+          </div>
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-fist-raised"></i>
+            </div>
+            <h3>Body Combat</h3>
+            <p>
+              Combina movimentos de artes marciais com música energética e
+              coreografias poderosas.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 50 min</span>
+              <span><i class="fas fa-signal"></i> Intenso</span>
+            </div>
+          </div>
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-biking"></i>
+            </div>
+            <h3>Spinning Pro</h3>
+            <p>
+              Aulas de ciclismo indoor com simulação de subidas, sprints e
+              resistência.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 45 min</span>
+              <span><i class="fas fa-signal"></i> Intenso</span>
+            </div>
+          </div>
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-water"></i>
+            </div>
+            <h3>Hidroginástica</h3>
+            <p>
+              Treino completo na piscina, com baixo impacto nas articulações e
+              alta resistência.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 50 min</span>
+              <span><i class="fas fa-signal"></i> Leve</span>
+            </div>
+          </div>
+          <div class="aula-card">
+            <div class="aula-icon">
+              <i class="fas fa-dumbbell"></i>
+            </div>
+            <h3>Power Lift</h3>
+            <p>
+              Foco em levantamento de peso com técnica perfeita e acompanhamento
+              do coach.
+            </p>
+            <div class="aula-meta">
+              <span><i class="fas fa-clock"></i> 60 min</span>
+              <span><i class="fas fa-signal"></i> Avançado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="depoimentos" id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">RESULTADOS REAIS</span>
+          <h2 class="section-title">
+            O que Nossos <span class="highlight">Alunos</span> Dizem
+          </h2>
+        </div>
+        <div class="depoimentos-slider" id="depoimentosSlider">
+          <div class="depoimento-card active">
+            <div class="depoimento-quote">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="depoimento-texto">
+              "Em 6 meses na ProFit, eliminei 18kg e ganhei músculos que nunca
+              imaginei ter. Os professores são incríveis, a estrutura é de
+              cinema, e a energia da academia me mantém motivada todos os dias."
+            </p>
+            <div class="depoimento-autor">
+              <img src="images/aluno1.jpg" alt="Mariana Santos" />
+              <div>
+                <h4>Mariana Santos</h4>
+                <span>Aluna há 8 meses | Plano Anual</span>
+              </div>
+            </div>
+            <div class="depoimento-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="depoimento-card">
+            <div class="depoimento-quote">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="depoimento-texto">
+              "Sou atleta amador e a ProFit me deu estrutura profissional. A
+              área de CrossFit é completa, os coaches entendem do assunto e me
+              preparam para minhas competições estaduais. Recomendo de olhos
+              fechados!"
+            </p>
+            <div class="depoimento-autor">
+              <img src="images/aluno2.jpg" alt="Ricardo Oliveira" />
+              <div>
+                <h4>Ricardo Oliveira</h4>
+                <span>Aluno há 1 ano | Plano Trimestral</span>
+              </div>
+            </div>
+            <div class="depoimento-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="depoimento-card">
+            <div class="depoimento-quote">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="depoimento-texto">
+              "Comecei aos 52 anos sem nunca ter pisado em uma academia. Hoje,
+              10 meses depois, tenho mais disposição que meus filhos! O método
+              da ProFit para iniciantes é acolhedor e eficaz. Mudou minha vida."
+            </p>
+            <div class="depoimento-autor">
+              <img src="images/aluno3.jpg" alt="Carlos Mendes" />
+              <div>
+                <h4>Carlos Mendes</h4>
+                <span>Aluno há 10 meses | Plano Anual</span>
+              </div>
+            </div>
+            <div class="depoimento-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="depoimento-card">
+            <div class="depoimento-quote">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="depoimento-texto">
+              "Aulas de yoga e pilates salvaram minha coluna! Como professora,
+              passo horas em pé e tinha dores constantes. Hoje, graças à ProFit,
+              ensino sem dor e ainda tenho energia sobrando para curtir meus
+              alunos."
+            </p>
+            <div class="depoimento-autor">
+              <img src="images/aluno4.jpg" alt="Fernanda Lima" />
+              <div>
+                <h4>Fernanda Lima</h4>
+                <span>Aluna há 5 meses | Plano Mensal</span>
+              </div>
+            </div>
+            <div class="depoimento-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="depoimentos-nav">
+          <button class="depo-btn prev" id="depoPrev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="depo-dots" id="depoDots"></div>
+          <button class="depo-btn next" id="depoNext">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="dicas" id="dicas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CONHECIMENTO</span>
+          <h2 class="section-title">
+            Dicas <span class="highlight">Profissionais</span>
+          </h2>
+          <p class="section-subtitle">
+            Conteúdo exclusivo dos nossos especialistas para acelerar seus
+            resultados dentro e fora da academia.
+          </p>
+        </div>
+        <div class="dicas-grid">
+          <div class="dica-card">
+            <div class="dica-image">
+              <img src="images/dica1.jpg" alt="Treino para Massa" />
+              <div class="dica-badge">
+                <i class="fas fa-dumbbell"></i>
+                <span>Treino</span>
+              </div>
+            </div>
+            <div class="dica-content">
+              <h3>Treino Rápido para Ganhar Massa</h3>
+              <p>
+                Protocolo de 30 minutos focado em exercícios compostos:
+                agachamento, supino, levantamento terra e desenvolvimento. 4
+                séries de 6-8 repetições com cargas desafiadoras e descanso de
+                90 segundos.
+              </p>
+              <a href="#cadastro" class="dica-link">
+                <span>Quero Esse Treino</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="dica-card">
+            <div class="dica-image">
+              <img src="images/dica2.jpg" alt="Nutrição Pré-Treino" />
+              <div class="dica-badge">
+                <i class="fas fa-apple-alt"></i>
+                <span>Nutrição</span>
+              </div>
+            </div>
+            <div class="dica-content">
+              <h3>O que Comer Antes e Depois do Treino</h3>
+              <p>
+                Pré-treino: carboidratos de baixo IG + proteína (banana com whey
+                1h antes). Pós-treino: proteína rápida + carboidratos simples
+                (whey com melancia) nas primeiras 30 minutos para recuperação.
+              </p>
+              <a href="#cadastro" class="dica-link">
+                <span>Quer Mais Dicas</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="dica-card">
+            <div class="dica-image">
+              <img src="images/dica3.jpg" alt="Hábito de Exercício" />
+              <div class="dica-badge">
+                <i class="fas fa-brain"></i>
+                <span>Hábitos</span>
+              </div>
+            </div>
+            <div class="dica-content">
+              <h3>Como Criar o Hábito de Exercício</h3>
+              <p>
+                Comece com apenas 15 minutos por dia. Use o método da cadeia:
+                não quebre sequências de dias consecutivos. Deixe o material
+                pronto na noite anterior e encontre um parceiro de treino para
+                accountability.
+              </p>
+              <a href="#cadastro" class="dica-link">
+                <span>Quero Começar</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="dica-card">
+            <div class="dica-image">
+              <img src="images/dica4.jpg" alt="Recuperação" />
+              <div class="dica-badge">
+                <i class="fas fa-bed"></i>
+                <span>Recuperação</span>
+              </div>
+            </div>
+            <div class="dica-content">
+              <h3>Sono e Recuperação Muscular</h3>
+              <p>
+                O crescimento muscular acontece durante o sono. Mantenha 7-9
+                horas de sono de qualidade. Evite telas 1h antes de dormir,
+                mantenha o quarto fresco e escuro, e considere suplementação de
+                magnésio e zinco.
+              </p>
+              <a href="#cadastro" class="dica-link">
+                <span>Saiba Mais</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TIRE SUAS DÚVIDAS</span>
+          <h2 class="section-title">
+            Perguntas <span class="highlight">Frequentes</span>
+          </h2>
+        </div>
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Quais são os horários de funcionamento?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Funcionamos de segunda a sexta das 5h às 23h, sábados das 7h às
+                20h e domingos das 8h às 14h. Feriados consulte nosso Instagram
+                ou app para horário especial.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Posso fazer uma aula experimental gratuita?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim! Oferecemos 7 dias de acesso gratuito para você conhecer
+                toda a estrutura, participar de aulas e sentir a energia da
+                ProFit. Basta preencher o formulário de cadastro e agendar sua
+                visita.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Existe taxa de matrícula ou cancelamento?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Não cobramos taxa de matrícula em nenhum plano. Para
+                cancelamento, solicitamos aviso prévio de 30 dias para planos
+                trimestral e anual, sem multas. O plano mensal pode ser
+                cancelado a qualquer momento.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Os planos incluem acompanhamento nutricional?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Planos trimestral e anual incluem 1 consulta nutricional mensal
+                com nossos nutricionistas especializados. O plano mensal oferece
+                desconto de 30% nas consultas avulsas. Também temos workshops
+                mensais gratuitos.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Preciso de experiência prévia para as aulas?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Não! Temos aulas para todos os níveis, desde iniciantes até
+                avançados. Nossos professores oferecem adaptações e progressões
+                para que cada aluno treine com segurança e eficiência,
+                independente da experiência.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Tem estacionamento disponível?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim, temos estacionamento próprio gratuito para alunos com vagas
+                cobertas e descobertas. Além disso, oferecemos serviço de
+                manobrista nos horários de pico (18h-21h).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="localizacao" id="localizacao">
+      <div class="container">
+        <div class="localizacao-wrapper">
+          <div class="localizacao-info">
+            <span class="section-tag">ONDE ESTAMOS</span>
+            <h2 class="section-title">
+              Venha Nos <span class="highlight">Conhecer</span>
+            </h2>
+            <p class="section-subtitle">
+              Estamos em um ponto de fácil acesso, com estacionamento próprio e
+              próximo às principais vias da cidade.
+            </p>
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="info-text">
+                  <h4>Endereço</h4>
+                  <p>
+                    Av. Fitness Pro, 1500 - Jardim Saúde<br />São Paulo, SP -
+                    CEP 04500-000
+                  </p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="info-text">
+                  <h4>Horário de Funcionamento</h4>
+                  <p>Seg-Sex: 5h às 23h<br />Sáb: 7h às 20h | Dom: 8h às 14h</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="info-text">
+                  <h4>Telefone</h4>
+                  <p>(11) 3456-7890<br />WhatsApp: (11) 98765-4321</p>
+                </div>
+              </div>
+            </div>
+            <a href="https://maps.google.com" target="_blank" class="mapa-btn">
+              <i class="fas fa-map-marked-alt"></i>
+              <span>Abrir no Google Maps</span>
+            </a>
+          </div>
+          <div class="localizacao-mapa">
+            <div class="mapa-container">
+              <img src="images/mapa.jpg" alt="Mapa da Localização" />
+              <div class="mapa-overlay">
+                <div class="mapa-pin">
+                  <i class="fas fa-map-pin"></i>
+                  <span>ProFit Academia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-final">
+      <div class="cta-bg"></div>
+      <div class="container">
+        <div class="cta-content">
+          <h2>Não Espere Mais para Começar</h2>
+          <p>
+            Cada dia que passa é uma oportunidade perdida de se tornar a melhor
+            versão de si mesmo. Junte-se a mais de 5.000 alunos que já
+            transformaram suas vidas na ProFit.
+          </p>
+          <a href="#cadastro" class="btn-cta-final">
+            <span>Quero Minha Transformação</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <div class="logo">
+                <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                <span class="logo-text"
+                  >Pro<span class="logo-highlight">Fit</span></span
+                >
+              </div>
+              <p>
+                Transformando vidas através do movimento desde 2018. Sua jornada
+                fitness começa aqui.
+              </p>
+              <div class="footer-social">
+                <a href="#" class="social-link"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+              </div>
+            </div>
+            <div class="footer-links">
+              <h4>Links Rápidos</h4>
+              <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#espaco">Nosso Espaço</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#aulas">Aulas</a></li>
+                <li><a href="#cadastro">Cadastre-se</a></li>
+              </ul>
+            </div>
+            <div class="footer-links">
+              <h4>Serviços</h4>
+              <ul>
+                <li><a href="#espaco">Musculação</a></li>
+                <li><a href="#espaco">Aulas Coletivas</a></li>
+                <li><a href="#espaco">CrossFit</a></li>
+                <li><a href="#dicas">Consultoria Nutricional</a></li>
+                <li><a href="#dicas">Personal Trainer</a></li>
+              </ul>
+            </div>
+            <div class="footer-links">
+              <h4>Contato</h4>
+              <ul>
+                <li><i class="fas fa-phone"></i> (11) 3456-7890</li>
+                <li><i class="fab fa-whatsapp"></i> (11) 98765-4321</li>
+                <li><i class="fas fa-envelope"></i> contato@profit.com.br</li>
+                <li>
+                  <i class="fas fa-map-marker-alt"></i> Av. Fitness Pro, 1500
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <p>ProFit Academia. Todos os direitos reservados.</p>
+            <div class="footer-legal">
+              <a href="#">Política de Privacidade</a>
+              <a href="#">Termos de Uso</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="chatbot" id="chatbot">
+      <div class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comment-dots"></i>
+        <span class="chatbot-notification">1</span>
+      </div>
+      <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+          <div class="chatbot-avatar">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="chatbot-info">
+            <h4>ProFit Assistente</h4>
+            <span><i class="fas fa-circle"></i> Online</span>
+          </div>
+          <button class="chatbot-close" id="chatbotClose">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+          <div class="message bot-message">
+            <div class="message-avatar">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="message-content">
+              <p>
+                Olá! Sou o assistente virtual da ProFit. Como posso te ajudar
+                hoje?
+              </p>
+              <span class="message-time">Agora</span>
+            </div>
+          </div>
+        </div>
+        <div class="chatbot-suggestions">
+          <button class="suggestion-btn" data-msg="Quero conhecer a academia">
+            <i class="fas fa-building"></i>
+            <span>Conhecer a academia</span>
+          </button>
+          <button class="suggestion-btn" data-msg="Como chegar até aí?">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Como chegar</span>
+          </button>
+          <button class="suggestion-btn" data-msg="Quais são os planos?">
+            <i class="fas fa-dollar-sign"></i>
+            <span>Ver planos</span>
+          </button>
+          <button class="suggestion-btn" data-msg="Horários de funcionamento">
+            <i class="fas fa-clock"></i>
+            <span>Horários</span>
+          </button>
+        </div>
+        <div class="chatbot-input">
+          <input
+            type="text"
+            id="chatbotInput"
+            placeholder="Digite sua dúvida..."
+          />
+          <button id="chatbotSend">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
